@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>WebAR Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+
+  <h1>Ver en Realidad Aumentada</h1>
+  <p>Pulsa el botón y apunta con la cámara</p>
+
+  <!-- BOTÓN AR PARA IPHONE -->
+  <a rel="ar" href=".usdz">
+    <img src="https://developer.apple.com/augmented-reality/quick-look/models/teapot/teapot.png"
+         alt="Ver en AR"
+         width="300">
+  </a>
+
+</body>
+</html>
